@@ -3,3 +3,26 @@
 
 x = 5 
 print(x)
+
+    # strings
+name = 'Ryan'
+print(name)
+
+    # numbers
+# int - these are integers and they are whole numbers
+# float - these are not whole numbers, on the contrary, they are decimals
+    # these are called floats because the point making it a decimal usually floats around 
+# something fun to remember: the complex number i representing a negative number, is actually j, most commonly used in engineering 
+    # ex: 
+            # 1j * 1j = (-1 + 0j)
+
+    # strings
+# cincatenating a string means to sort of mush them together
+    # you CAN'T do a string plus a number
+# ex: adding 2 string values 
+num1 = '1' 
+num2 = '2'
+concatenation = num1 + num2
+print(concatenation)
+
+
