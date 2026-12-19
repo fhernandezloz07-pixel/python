@@ -18,11 +18,16 @@ print(name)
 
     # strings
 # cincatenating a string means to sort of mush them together
-    # you CAN'T do a string plus a number
-# ex: adding 2 string values 
+    # ex: adding 2 string values 
 num1 = '1' 
 num2 = '2'
 concatenation = num1 + num2
-print(concatenation)
+print(concatenation) # this should print 12
+# important note: you CAN'T do a string plus a number
 
-
+    # Booleans
+# these are trye and false values, they start with a capital letter
+# How are they used in programming, they are the result of statements
+    # 1 equal sign = is an assignment operator
+    # 2 equal signs == is for statements!!! - this is a comparison operator
+    # ex: 1 == 1 is True, 1 == 2 is False
